@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene25" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art25" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":25,"tag":"หลังควบรวม   /   สิ้นปี 2567","src":"กสทช.  •  ดัชนีชี้วัดฯ 2567  ภาพ 3-6   /   ผลรวมอาจคลาดเคลื่อนจากการปัดเศษ","start":228.06666666666666,"dur":10.26666666666668,"cues":[0.5600000000000023,2.52429166666667,5.90958333333333]};const ctx=document.getElementById("art25").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene25"]=tl;
+</script></template>

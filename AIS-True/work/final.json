@@ -1,0 +1,337 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "mime_codec_string": "avc1.640028",
+      "width": 1920,
+      "height": 1080,
+      "coded_width": 1920,
+      "coded_height": 1080,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 4978176,
+      "duration": "324.100000",
+      "bit_rate": "644791",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "9723",
+      "extradata_size": 49,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "encoder": "Lavc62.28.101 libx264"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "mime_codec_string": "mp4a.40.2",
+      "sample_fmt": "fltp",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 0,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/48000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 15556800,
+      "duration": "324.100000",
+      "bit_rate": "195438",
+      "nb_frames": "15194",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "tha",
+        "handler_name": "SoundHandler"
+      }
+    },
+    {
+      "index": 2,
+      "codec_name": "mov_text",
+      "codec_long_name": "MOV text",
+      "codec_type": "subtitle",
+      "codec_tag_string": "tx3g",
+      "codec_tag": "0x67337874",
+      "id": "0x3",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/1000000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 321595000,
+      "duration": "321.595000",
+      "bit_rate": "318",
+      "nb_frames": "195",
+      "extradata_size": 68,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "tha",
+        "handler_name": "ภาษาไทย"
+      }
+    },
+    {
+      "index": 3,
+      "codec_name": "bin_data",
+      "codec_long_name": "binary data",
+      "codec_type": "data",
+      "codec_tag_string": "text",
+      "codec_tag": "0x74786574",
+      "id": "0x4",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/1000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 324100,
+      "duration": "324.100000",
+      "bit_rate": "18",
+      "nb_frames": "10",
+      "extradata_size": 63,
+      "disposition": {
+        "default": 0,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "eng",
+        "handler_name": "SubtitleHandler"
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": 0,
+      "time_base": "1/1000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 20367,
+      "end_time": "20.367000",
+      "tags": {
+        "title": "ย้ายค่ายหรือเปลี่ยนแบรนด์"
+      }
+    },
+    {
+      "id": 1,
+      "time_base": "1/1000",
+      "start": 20367,
+      "start_time": "20.367000",
+      "end": 68667,
+      "end_time": "68.667000",
+      "tags": {
+        "title": "สัมปทานและสงครามเติมเงิน"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/1000",
+      "start": 68667,
+      "start_time": "68.667000",
+      "end": 87367,
+      "end_time": "87.367000",
+      "tags": {
+        "title": "ผู้ท้าชิงชื่อ Orange"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/1000",
+      "start": 87367,
+      "start_time": "87.367000",
+      "end": 119500,
+      "end_time": "119.500000",
+      "tags": {
+        "title": "ศึกประมูลคลื่น"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/1000",
+      "start": 119500,
+      "start_time": "119.500000",
+      "end": 139933,
+      "end_time": "139.933000",
+      "tags": {
+        "title": "ทำไมขนาดเครือข่ายจึงสำคัญ"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/1000",
+      "start": 139933,
+      "start_time": "139.933000",
+      "end": 180900,
+      "end_time": "180.900000",
+      "tags": {
+        "title": "ดีลที่เปลี่ยนผู้นำตลาด"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/1000",
+      "start": 180900,
+      "start_time": "180.900000",
+      "end": 228067,
+      "end_time": "228.067000",
+      "tags": {
+        "title": "มติ กสทช. และบิล 300 บาท"
+      }
+    },
+    {
+      "id": 7,
+      "time_base": "1/1000",
+      "start": 228067,
+      "start_time": "228.067000",
+      "end": 247200,
+      "end_time": "247.200000",
+      "tags": {
+        "title": "สองยักษ์กับผู้เล่นรายอื่น"
+      }
+    },
+    {
+      "id": 8,
+      "time_base": "1/1000",
+      "start": 247200,
+      "start_time": "247.200000",
+      "end": 290167,
+      "end_time": "290.167000",
+      "tags": {
+        "title": "รวมโครงข่ายและดีล 3BB"
+      }
+    },
+    {
+      "id": 9,
+      "time_base": "1/1000",
+      "start": 290167,
+      "start_time": "290.167000",
+      "end": 324100,
+      "end_time": "324.100000",
+      "tags": {
+        "title": "กลับมาที่บิลของคุณ"
+      }
+    }
+  ],
+  "format": {
+    "filename": "out/AIS-True-dtac.mp4",
+    "nb_streams": 4,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_long_name": "QuickTime / MOV",
+    "start_time": "0.000000",
+    "duration": "324.100000",
+    "size": "34411366",
+    "bit_rate": "849401",
+    "probe_score": 100,
+    "tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "title": "AIS vs True (+dtac) — สงครามมือถือไทย 3 ทศวรรษ",
+      "encoder": "Lavf62.12.101"
+    }
+  }
+}

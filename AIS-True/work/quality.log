@@ -1,0 +1,159 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'out/AIS-True-dtac.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : AIS vs True (+dtac) — สงครามมือถือไทย 3 ทศวรรษ
+    encoder         : Lavf62.12.101
+  Duration: 00:05:24.10, start: 0.000000, bitrate: 849 kb/s
+  Chapters:
+    Chapter #0:0: start 0.000000, end 20.367000
+      Metadata:
+        title           : ย้ายค่ายหรือเปลี่ยนแบรนด์
+    Chapter #0:1: start 20.367000, end 68.667000
+      Metadata:
+        title           : สัมปทานและสงครามเติมเงิน
+    Chapter #0:2: start 68.667000, end 87.367000
+      Metadata:
+        title           : ผู้ท้าชิงชื่อ Orange
+    Chapter #0:3: start 87.367000, end 119.500000
+      Metadata:
+        title           : ศึกประมูลคลื่น
+    Chapter #0:4: start 119.500000, end 139.933000
+      Metadata:
+        title           : ทำไมขนาดเครือข่ายจึงสำคัญ
+    Chapter #0:5: start 139.933000, end 180.900000
+      Metadata:
+        title           : ดีลที่เปลี่ยนผู้นำตลาด
+    Chapter #0:6: start 180.900000, end 228.067000
+      Metadata:
+        title           : มติ กสทช. และบิล 300 บาท
+    Chapter #0:7: start 228.067000, end 247.200000
+      Metadata:
+        title           : สองยักษ์กับผู้เล่นรายอื่น
+    Chapter #0:8: start 247.200000, end 290.167000
+      Metadata:
+        title           : รวมโครงข่ายและดีล 3BB
+    Chapter #0:9: start 290.167000, end 324.100000
+      Metadata:
+        title           : กลับมาที่บิลของคุณ
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1920x1080, 644 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.101 libx264
+  Stream #0:1[0x2](tha): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 195 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+  Stream #0:2[0x3](tha): Subtitle: mov_text (tx3g / 0x67337874), 0 kb/s (default)
+    Metadata:
+      handler_name    : ภาษาไทย
+  Stream #0:3[0x4](eng): Data: bin_data (text / 0x74786574), 0 kb/s
+    Metadata:
+      handler_name    : SubtitleHandler
+Stream mapping:
+  Stream #0:0 (h264) -> split:default
+  Stream #0:1 (aac) -> ebur128:default
+  tile:default -> Stream #0:0 (mjpeg)
+  ebur128:out0 -> Stream #1:0 (pcm_s16le)
+Press [q] to stop, [?] for help
+Output #1, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : AIS vs True (+dtac) — สงครามมือถือไทย 3 ทศวรรษ
+    encoder         : Lavf62.12.101
+  Chapters:
+    Chapter #1:0: start 0.000000, end 20.367000
+      Metadata:
+        title           : ย้ายค่ายหรือเปลี่ยนแบรนด์
+    Chapter #1:1: start 20.367000, end 68.667000
+      Metadata:
+        title           : สัมปทานและสงครามเติมเงิน
+    Chapter #1:2: start 68.667000, end 87.367000
+      Metadata:
+        title           : ผู้ท้าชิงชื่อ Orange
+    Chapter #1:3: start 87.367000, end 119.500000
+      Metadata:
+        title           : ศึกประมูลคลื่น
+    Chapter #1:4: start 119.500000, end 139.933000
+      Metadata:
+        title           : ทำไมขนาดเครือข่ายจึงสำคัญ
+    Chapter #1:5: start 139.933000, end 180.900000
+      Metadata:
+        title           : ดีลที่เปลี่ยนผู้นำตลาด
+    Chapter #1:6: start 180.900000, end 228.067000
+      Metadata:
+        title           : มติ กสทช. และบิล 300 บาท
+    Chapter #1:7: start 228.067000, end 247.200000
+      Metadata:
+        title           : สองยักษ์กับผู้เล่นรายอื่น
+    Chapter #1:8: start 247.200000, end 290.167000
+      Metadata:
+        title           : รวมโครงข่ายและดีล 3BB
+    Chapter #1:9: start 290.167000, end 324.100000
+      Metadata:
+        title           : กลับมาที่บิลของคุณ
+  Stream #1:0: Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+    Metadata:
+      encoder         : Lavc62.28.101 pcm_s16le
+Output #0, image2, to 'work/decoded.jpg':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : AIS vs True (+dtac) — สงครามมือถือไทย 3 ทศวรรษ
+    encoder         : Lavf62.12.101
+  Chapters:
+    Chapter #0:0: start 0.000000, end 20.367000
+      Metadata:
+        title           : ย้ายค่ายหรือเปลี่ยนแบรนด์
+    Chapter #0:1: start 20.367000, end 68.667000
+      Metadata:
+        title           : สัมปทานและสงครามเติมเงิน
+    Chapter #0:2: start 68.667000, end 87.367000
+      Metadata:
+        title           : ผู้ท้าชิงชื่อ Orange
+    Chapter #0:3: start 87.367000, end 119.500000
+      Metadata:
+        title           : ศึกประมูลคลื่น
+    Chapter #0:4: start 119.500000, end 139.933000
+      Metadata:
+        title           : ทำไมขนาดเครือข่ายจึงสำคัญ
+    Chapter #0:5: start 139.933000, end 180.900000
+      Metadata:
+        title           : ดีลที่เปลี่ยนผู้นำตลาด
+    Chapter #0:6: start 180.900000, end 228.067000
+      Metadata:
+        title           : มติ กสทช. และบิล 300 บาท
+    Chapter #0:7: start 228.067000, end 247.200000
+      Metadata:
+        title           : สองยักษ์กับผู้เล่นรายอื่น
+    Chapter #0:8: start 247.200000, end 290.167000
+      Metadata:
+        title           : รวมโครงข่ายและดีล 3BB
+    Chapter #0:9: start 290.167000, end 324.100000
+      Metadata:
+        title           : กลับมาที่บิลของคุณ
+  Stream #0:0: Video: mjpeg, yuv420p(pc, bt709/unknown/unknown, progressive), 1280x1080, q=2-31, 200 kb/s, 1.25 fps, 1.25 tbn
+    Metadata:
+      encoder         : Lavc62.28.101 mjpeg
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[Parsed_ebur128_6 @ 0000020d911a9cc0] Summary:
+
+  Integrated loudness:
+    I:         -16.3 LUFS
+    Threshold: -26.8 LUFS
+
+  Loudness range:
+    LRA:         2.2 LU
+    Threshold: -36.8 LUFS
+    LRA low:   -18.0 LUFS
+    LRA high:  -15.8 LUFS
+
+  True peak:
+    Peak:       -1.0 dBFS
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A dup=6 drop=0 speed=N/A elapsed=0:00:06.16    [out#0/image2 @ 0000020d91120bc0] video:292KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[out#1/null @ 0000020d911a9a80] video:0KiB audio:60772KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.2 q=2.0 Lsize=N/A time=00:00:00.80 bitrate=N/A dup=6 drop=0 speed=0.129x elapsed=0:00:06.18    

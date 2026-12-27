@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thai Business Video"
+  short_description: "วิจัยและผลิตสารคดีธุรกิจไทยด้วยภาพเคลื่อนไหวและดนตรี"
+  default_prompt: "ใช้ $thai-business-video ค้นข้อมูลและทำสารคดีธุรกิจไทยเรื่อง [หัวข้อ] พร้อมแหล่งอ้างอิง ภาพเคลื่อนไหว สี และดนตรีประกอบ"

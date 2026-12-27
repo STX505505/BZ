@@ -1,0 +1,52 @@
+;FFMETADATA1
+title=AIS vs True (+dtac) — สงครามมือถือไทย 3 ทศวรรษ
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=20367
+title=ย้ายค่ายหรือเปลี่ยนแบรนด์
+[CHAPTER]
+TIMEBASE=1/1000
+START=20367
+END=68667
+title=สัมปทานและสงครามเติมเงิน
+[CHAPTER]
+TIMEBASE=1/1000
+START=68667
+END=87367
+title=ผู้ท้าชิงชื่อ Orange
+[CHAPTER]
+TIMEBASE=1/1000
+START=87367
+END=119500
+title=ศึกประมูลคลื่น
+[CHAPTER]
+TIMEBASE=1/1000
+START=119500
+END=139933
+title=ทำไมขนาดเครือข่ายจึงสำคัญ
+[CHAPTER]
+TIMEBASE=1/1000
+START=139933
+END=180900
+title=ดีลที่เปลี่ยนผู้นำตลาด
+[CHAPTER]
+TIMEBASE=1/1000
+START=180900
+END=228067
+title=มติ กสทช. และบิล 300 บาท
+[CHAPTER]
+TIMEBASE=1/1000
+START=228067
+END=247200
+title=สองยักษ์กับผู้เล่นรายอื่น
+[CHAPTER]
+TIMEBASE=1/1000
+START=247200
+END=290167
+title=รวมโครงข่ายและดีล 3BB
+[CHAPTER]
+TIMEBASE=1/1000
+START=290167
+END=324100
+title=กลับมาที่บิลของคุณ

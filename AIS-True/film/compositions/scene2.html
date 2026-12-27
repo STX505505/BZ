@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene2" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art2" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":2,"tag":"1 มีนาคม 2566","src":"Telenor  •  01.03.2023","start":6.633333333333334,"dur":6.966666666666666,"cues":[0.5599999999999996,4.009708333333333]};const ctx=document.getElementById("art2").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene2"]=tl;
+</script></template>

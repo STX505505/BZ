@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene29" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art29" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":29,"tag":"15 พฤศจิกายน 2566","src":"AIS  •  รายงานประจำปี 2566","start":269.76666666666665,"dur":10.800000000000011,"cues":[0.2400000000000091,2.0357916666666824,7.311374999999998]};const ctx=document.getElementById("art29").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene29"]=tl;
+</script></template>

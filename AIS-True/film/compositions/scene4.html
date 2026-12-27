@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene4" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art4" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":4,"tag":"พ.ศ. 2533","src":"AIS  •  Annual Report 2002  /  สัญญาสัมปทาน","start":20.366666666666667,"dur":11.466666666666665,"cues":[0.5599999999999987,5.014083333333332,7.885083333333334]};const ctx=document.getElementById("art4").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene4"]=tl;
+</script></template>

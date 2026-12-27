@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene6" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art6" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":6,"tag":"สิ้นปี 2545","src":"AIS  •  MD&A 2002  /  ตัวเลขปัดเศษ","start":40.03333333333333,"dur":9.899999999999999,"cues":[0.240000000000002,3.5492500000000007,5.9962916666666715]};const ctx=document.getElementById("art6").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene6"]=tl;
+</script></template>

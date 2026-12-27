@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene8" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art8" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":8,"tag":"โปร Happy  •  2548","src":"Positioning  •  เงื่อนไขโปร Happy 1 บาท 24 ชั่วโมง","start":58.13333333333333,"dur":10.533333333333339,"cues":[0.240000000000002,3.7517916666666693,6.29604166666666]};const ctx=document.getElementById("art8").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene8"]=tl;
+</script></template>

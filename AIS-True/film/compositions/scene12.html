@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene12" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art12" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":12,"tag":"ธันวาคม 2558   /   900 MHz","src":"กสทช.  •  ผลประมูล 19 ธ.ค. 2558","start":98.96666666666667,"dur":10.899999999999991,"cues":[0.23999999999999488,3.8786249999999995,6.912374999999997]};const ctx=document.getElementById("art12").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene12"]=tl;
+</script></template>

@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene3" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art3" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":3,"tag":"ย้อนกลับไปปี 2533","src":"AIS  •  Annual Report 2002","start":13.6,"dur":6.7666666666666675,"cues":[0.2400000000000002,3.9169166666666673]};const ctx=document.getElementById("art3").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene3"]=tl;
+</script></template>

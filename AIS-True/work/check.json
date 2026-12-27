@@ -1,0 +1,118 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 34
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 324.1,
+    "samples": [
+      18.006,
+      54.017,
+      90.028,
+      126.039,
+      162.05,
+      198.061,
+      234.072,
+      270.083,
+      306.094,
+      324.067
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      18.006,
+      90.028,
+      162.05,
+      234.072,
+      306.094
+    ],
+    "checked": 0,
+    "passed": 0
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.5409999999999968,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "f8098189-3f03-4ab8-a59f-6f12c0074663",
+    "revision": null,
+    "report": "C:\\Code\\Me\\BizWars\\AIS-True\\film\\.hyperframes\\artifacts\\checks\\f8098189-3f03-4ab8-a59f-6f12c0074663.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.76",
+    "latestVersion": "0.10.76",
+    "updateAvailable": false,
+    "checkedAt": "2026-12-27T06:42:28.714Z",
+    "skillsOutdated": 4,
+    "skillsMissing": 2,
+    "updateNotice": "For the user: 4 installed HyperFrames skills are out of date and 2 core skills are missing (this run is HyperFrames CLI 0.10.76). To update them, run: npx hyperframes update"
+  }
+}

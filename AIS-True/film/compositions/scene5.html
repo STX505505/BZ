@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene5" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art5" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":5,"tag":"ยุคบัตรเติมเงิน","src":"AIS  •  MD&A 2002","start":31.833333333333332,"dur":8.2,"cues":[0.23999999999999844,2.711124999999999,4.822083333333335]};const ctx=document.getElementById("art5").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene5"]=tl;
+</script></template>

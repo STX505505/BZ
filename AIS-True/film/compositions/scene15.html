@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene15" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art15" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":15,"tag":"ตัวอย่างสมมติ   /   ต้นทุนคงที่","src":"สมมติให้โครงข่ายเดิมยังรองรับได้  •  ไม่มีต้นทุนเพิ่ม","start":130.43333333333334,"dur":9.5,"cues":[0.2400000000000091,3.622041666666661,5.831166666666661]};const ctx=document.getElementById("art15").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene15"]=tl;
+</script></template>

@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene7" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art7" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":7,"tag":"dtac  /  Happy  •  2548","src":"Positioning  •  กุมภาพันธ์ 2548","start":49.93333333333333,"dur":8.200000000000003,"cues":[0.240000000000002,2.1923333333333375,6.317083333333336]};const ctx=document.getElementById("art7").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene7"]=tl;
+</script></template>

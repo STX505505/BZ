@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene13" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art13" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":13,"tag":"900 MHz   /   2558 – 2559","src":"กสทช.  •  2558    /    The Nation  •  27.05.2016","start":109.86666666666666,"dur":9.63333333333334,"cues":[0.2400000000000091,2.4012500000000045,5.127916666666678]};const ctx=document.getElementById("art13").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene13"]=tl;
+</script></template>

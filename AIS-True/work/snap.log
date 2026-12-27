@@ -1,0 +1,35 @@
+◆  Capturing 10 frames at [2.6s, 11s, 27s, 105s, 152s, 164s, 204s, 221s, 281s, 320s] from film
+   ⚠ Snapshots were not recorded: C:\Code\Me\BizWars\AIS-True\film is now another project.
+
+   Fonts: 1 loaded
+   Note: added an end-of-timeline frame at 323.85s. Short beats between your --at times may still be skipped — pass them explicitly.
+[hyperframes] snapshot: frame 1/11 at 2.6s
+[hyperframes] snapshot: frame 2/11 at 11s
+[hyperframes] snapshot: frame 3/11 at 27s
+[hyperframes] snapshot: frame 4/11 at 105s
+[hyperframes] snapshot: frame 5/11 at 152s
+[hyperframes] snapshot: frame 6/11 at 164s
+[hyperframes] snapshot: frame 7/11 at 204s
+[hyperframes] snapshot: frame 8/11 at 221s
+[hyperframes] snapshot: frame 9/11 at 281s
+[hyperframes] snapshot: frame 10/11 at 320s
+[hyperframes] snapshot: frame 11/11 at 323.85s
+
+◇  11 snapshots saved to C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\frame-00-at-2.6s.png
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\frame-01-at-11s.png
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\frame-02-at-27s.png
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\frame-03-at-105s.png
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\frame-04-at-152s.png
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\frame-05-at-164s.png
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\frame-06-at-204s.png
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\frame-07-at-221s.png
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\frame-08-at-281s.png
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\frame-09-at-320s.png
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\frame-10-at-323.85s.png
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\contact-sheet-1.jpg (grid view for AI review)
+   C:\Code\Me\BizWars\AIS-True\film\.hyperframes\artifacts\snapshots\6cda083d-78dd-4752-8523-a9b18b60f2d5\contact-sheet-2.jpg (grid view for AI review)
+
+  2 HyperFrames skills out of date or missing.
+  For the user: npx hyperframes skills update refreshes them.
+

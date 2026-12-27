@@ -1,0 +1,4 @@
+<template><div id="root" data-composition-id="scene21" data-width="1920" data-height="1080" style="position:absolute;inset:0"><canvas id="art21" width="1920" height="1080"></canvas></div><script>
+const tl=gsap.timeline({paused:true});const cue={time:0};const data={"id":21,"tag":"1 มีนาคม 2566","src":"Telenor  •  กสทช.  /  มีนาคม 2566","start":190.4,"dur":8.866666666666674,"cues":[0.23999999999998067,2.668833333333339,4.769374999999997]};const ctx=document.getElementById("art21").getContext("2d");
+const paint=()=>window.AISFilm(ctx,data,cue.time);paint();document.fonts.ready.then(paint);tl.to(cue,{time:data.dur,duration:data.dur,ease:"none",onUpdate:paint},0);window.__timelines["scene21"]=tl;
+</script></template>
